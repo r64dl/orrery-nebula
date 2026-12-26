@@ -1,0 +1,52 @@
+<p align="center"><img src="art/banner.webp" width="100%" alt="Orrery Nebula. Give it one line. AI agents make the game, the trailer, the TikToks and the pictures."></p>
+
+<p align="center">Orrery Nebula is an app for Mac and Windows that makes games by itself.<br>Type an idea, or leave it empty and let the agents find one.</p>
+
+<p align="center"><img src="art/start.webp" width="92%" alt="The start page, asking: What are we making?"></p>
+
+<h2 align="center">One line in, a whole game out</h2>
+
+<p align="center">A director plans it. Up to three agents build, draw and film side by side.<br>Another one checks the work and sends back what isn’t good enough.</p>
+
+<p align="center"><img src="art/working.webp" width="92%" alt="Two filmmakers at work on a trailer and a TikTok, in front of the nebula"></p>
+
+<h2 align="center">A sample trailer</h2>
+
+<p align="center"><a href="art/Night-Angler-trailer.mp4"><img src="art/trailer.webp" width="92%" alt="Play the Night Angler trailer, 30 seconds with sound"></a></p>
+<p align="center"><sub>Filmed, voiced and cut by the app’s film maker in a test run. The game and the script were prepared for the test, so an AI model didn’t write them.</sub></p>
+
+## What it makes
+
+- **Games** for the browser, or for Roblox through Roblox Studio.
+- **Trailers, TikToks and YouTube videos** filmed from the game itself, with a voice and music.
+- **Icons, thumbnails, renders and 3D models.**
+- **Changes you ask for.** Click on a picture or a film, write what should change, and the same agent does it again.
+
+## What you need
+
+- A Claude or ChatGPT account. The agents work on your own plan, and running by themselves uses up its limits.
+- A Mac with an Apple chip, or a 64-bit Windows PC.
+- For Roblox games, Roblox Studio open on the same computer.
+
+## What you still do yourself
+
+- **TikTok:** the film and its words are ready, and you press Post.
+- **YouTube:** it uploads for you only after you connect your channel with your own free Google key.
+- **Roblox:** you press Publish in Studio, and you start any ads.
+
+## What has been tested
+
+This is an early version, so here is where it stands.
+
+| | |
+| --- | --- |
+| **Tested on Linux** | The app, the film maker, updates, and a full run from idea to films with a stand-in for the AI |
+| **Not tested yet** | Real Macs and Windows PCs, real Claude and ChatGPT accounts, YouTube, Roblox Studio and Roblox ads |
+
+## Updates
+
+The app looks here for new versions and starts them the next time you open it. It only accepts ones that carry our signature. You can switch this off in Settings.
+
+<p align="center">From the maker of <a href="https://github.com/r64dl/orrery">Orrery</a> and <a href="https://github.com/r64dl/orrery-voice">Orrery Voice</a>.</p>
+
+<p align="center"><sub>Made by 64. © 2026 64. All rights reserved. The source code isn’t public.<br>Not made by, or connected with, Roblox, TikTok, YouTube, Google, Anthropic or OpenAI.</sub></p>
