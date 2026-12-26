@@ -22,6 +22,13 @@
 <p align="center"><img src="art/map.webp" width="92%" alt="An island village with a dock and a lighthouse, seen from above, from a corner, from the dock and at the lighthouse"></p>
 <p align="center"><sub>A test map, built by the app’s Blender part from a script prepared for the test.</sub></p>
 
+<h2 align="center">See how it goes</h2>
+
+<p align="center">Graphs of the work, your films, your players next to other games, and the kinds of Roblox games that have room.</p>
+
+<p align="center"><img src="art/numbers.webp" width="92%" alt="The Numbers page: jobs finished, hours of work, films, a graph of each day, and the hours the agents work"></p>
+<p align="center"><sub>Shown with made-up numbers.</sub></p>
+
 <h2 align="center">A sample trailer</h2>
 
 <p align="center"><a href="art/Night-Angler-trailer.mp4"><img src="art/trailer.webp" width="92%" alt="Play the Night Angler trailer, 30 seconds with sound"></a></p>
@@ -33,6 +40,9 @@
 - **Trailers, TikToks and YouTube videos** filmed from the game itself, with a voice and music.
 - **Maps** built in Blender, with the Blender file for you to keep.
 - **Icons and thumbnails** painted by ChatGPT when you’re signed in to it, plus renders and 3D models.
+- **Game after game.** Put ideas in the queue and they’re made one after another, in the hours you choose, with a report every day.
+- **Sound, music and other languages** for the game itself.
+- **Older versions** of a browser game you can go back to, and a zip ready for itch.io.
 - **Changes you ask for.** Click on a picture or a film, write what should change, and the same agent does it again.
 
 ## What you need
