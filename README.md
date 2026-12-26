@@ -24,7 +24,9 @@
 
 <p align="center"><img src="art/forge.webp" width="92%" alt="A forge with an open treasure chest full of gold and gems, barrels, an anvil, a sword, lanterns and three potions"></p>
 <p align="center">Worn edges, wood grain, real light. Or, for simple and funny Roblox games, studs with a lot of detail:</p>
-<p align="center"><img src="art/studs.webp" width="92%" alt="A street of brick-built houses with flowers in the windows, trees, two cars and three waving figures"></p>
+<p align="center"><img src="art/studs.webp" width="92%" alt="A street of smooth blocks with square studs, two gated bases, and a banana, a donut and a cactus walking down the road"></p>
+<p align="center">They start from working parts, so the walking, the menus and the saving are good from the first day:</p>
+<p align="center"><img src="art/egg-island.webp" width="92%" alt="A small island game with a window that shows five pets and their chances"></p>
 <p align="center"><sub>Both made with the app’s own Blender tools, from scripts written by Claude Opus 5.6 while building the app.</sub></p>
 
 <h2 align="center">See where players drop off</h2>
@@ -43,8 +45,9 @@
 
 <h2 align="center">A sample trailer</h2>
 
-<p align="center"><a href="art/Night-Angler-trailer.mp4"><img src="art/trailer.webp" width="92%" alt="Play the Night Angler trailer, 30 seconds with sound"></a></p>
-<p align="center"><sub>Filmed, voiced and cut by the app’s film maker in a test run. The game and the script were prepared for the test, so an AI model didn’t write them.</sub></p>
+<p align="center">Real play, filmed close and calm. Words that land on the beat, and one that breaks open on the drop.</p>
+<p align="center"><a href="art/Egg-Island-trailer.mp4"><img src="art/egg-trailer.webp" width="92%" alt="Play the Egg Island trailer, 32 seconds with sound"></a></p>
+<p align="center"><sub>Filmed and cut with the app’s own film kit. Claude Opus 5.6 wrote the game and the cut while building the app. Music: Cyber March by iamoneabe, CC0.</sub></p>
 
 ## What it makes
 
