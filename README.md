@@ -15,12 +15,24 @@
 
 <p align="center"><img src="art/working.webp" width="92%" alt="Two filmmakers at work on a trailer and a TikTok, in front of the nebula"></p>
 
-<h2 align="center">Every map is built in Blender</h2>
+<h2 align="center">Every map and model is built in Blender</h2>
 
 <p align="center">Claude Opus 5.6 plans the place, builds it in Blender, looks at it from the player’s height and builds it again.</p>
 
 <p align="center"><img src="art/map.webp" width="92%" alt="An island village with a dock and a lighthouse, seen from above, from a corner, from the dock and at the lighthouse"></p>
 <p align="center"><sub>A test map, built by the app’s Blender part from a script prepared for the test.</sub></p>
+
+<p align="center"><img src="art/forge.webp" width="92%" alt="A forge with an open treasure chest full of gold and gems, barrels, an anvil, a sword, lanterns and three potions"></p>
+<p align="center">Worn edges, wood grain, real light. Or, for simple and funny Roblox games, studs with a lot of detail:</p>
+<p align="center"><img src="art/studs.webp" width="92%" alt="A street of brick-built houses with flowers in the windows, trees, two cars and three waving figures"></p>
+<p align="center"><sub>Both made with the app’s own Blender tools, from scripts written by Claude Opus 5.6 while building the app.</sub></p>
+
+<h2 align="center">See where players drop off</h2>
+
+<p align="center">Funnels for your Roblox games, in percentages: from seeing the icon to pressing Play, staying and coming back.<br>Next to them, what to improve first, with a button that lets the agents do it.</p>
+
+<p align="center"><img src="art/funnel.webp" width="92%" alt="The funnel page: bars for each step with percentages, and a list of what to improve first"></p>
+<p align="center"><sub>Shown with made-up numbers. Needs your own Roblox key.</sub></p>
 
 <h2 align="center">See how it goes</h2>
 
@@ -38,8 +50,10 @@
 
 - **Games** for the browser, or for Roblox through Roblox Studio.
 - **Trailers, TikToks and YouTube videos** filmed from the game itself, with a voice and music.
-- **Maps** built in Blender, with the Blender file for you to keep.
-- **Icons and thumbnails** painted by ChatGPT when you’re signed in to it, plus renders and 3D models.
+- **Maps and 3D models** built in Blender by Claude Opus 5.6, with the Blender files for you to keep. Characters come with their movements.
+- **Screens, icons and thumbnails** by ChatGPT 6.3 when you’re signed in to it, plus renders taken in Blender.
+- **Funnels** for your Roblox games, and what to improve first.
+- **Full automation.** One switch, and it finds ideas, makes the games and films, and keeps improving them.
 - **Game after game.** Put ideas in the queue and they’re made one after another, in the hours you choose, with a report every day.
 - **Sound, music and other languages** for the game itself.
 - **Older versions** of a browser game you can go back to, and a zip ready for itch.io.
@@ -49,8 +63,8 @@
 
 - A Claude or ChatGPT account. The agents work on your own plan, and running by themselves uses up its limits.
 - A Mac with an Apple chip, or a 64-bit Windows PC.
-- [Blender](https://www.blender.org/download/) 4 or newer for maps. It’s free. Maps also need a Claude plan that includes Opus 5.6.
-- For Roblox games, Roblox Studio open on the same computer, and your own Roblox key so finished maps can go into your game.
+- [Blender](https://www.blender.org/download/) 4 or newer for maps and models. It’s free. They also need a Claude plan that includes Opus 5.6.
+- For Roblox games, Roblox Studio open on the same computer, and your own Roblox key so finished maps, models and icons can go into your game and you can see your funnels.
 
 ## Install
 
@@ -77,7 +91,7 @@ This is an early version, so here is where it stands.
 
 | | |
 | --- | --- |
-| **Tested on Linux** | The app, the film maker, updates, and building a map in Blender, and a full run from idea to films with a stand-in for the AI |
+| **Tested on Linux** | The app, the film maker, updates, and building maps, models and pictures in Blender, and a full run from idea to films with a stand-in for the AI |
 | **Not tested yet** | Real Macs and Windows PCs, real Claude and ChatGPT accounts, YouTube, Roblox Studio and Roblox ads |
 
 ## Updates
