@@ -10,6 +10,13 @@
 
 <p align="center"><img src="art/working.webp" width="92%" alt="Two filmmakers at work on a trailer and a TikTok, in front of the nebula"></p>
 
+<h2 align="center">Every map is built in Blender</h2>
+
+<p align="center">Claude Opus 5.6 plans the place, builds it in Blender, looks at it from the player’s height and builds it again.</p>
+
+<p align="center"><img src="art/map.webp" width="92%" alt="An island village with a dock and a lighthouse, seen from above, from a corner, from the dock and at the lighthouse"></p>
+<p align="center"><sub>A test map, built by the app’s Blender part from a script prepared for the test.</sub></p>
+
 <h2 align="center">A sample trailer</h2>
 
 <p align="center"><a href="art/Night-Angler-trailer.mp4"><img src="art/trailer.webp" width="92%" alt="Play the Night Angler trailer, 30 seconds with sound"></a></p>
@@ -19,14 +26,16 @@
 
 - **Games** for the browser, or for Roblox through Roblox Studio.
 - **Trailers, TikToks and YouTube videos** filmed from the game itself, with a voice and music.
-- **Icons, thumbnails, renders and 3D models.**
+- **Maps** built in Blender, with the Blender file for you to keep.
+- **Icons and thumbnails** painted by ChatGPT when you’re signed in to it, plus renders and 3D models.
 - **Changes you ask for.** Click on a picture or a film, write what should change, and the same agent does it again.
 
 ## What you need
 
 - A Claude or ChatGPT account. The agents work on your own plan, and running by themselves uses up its limits.
 - A Mac with an Apple chip, or a 64-bit Windows PC.
-- For Roblox games, Roblox Studio open on the same computer.
+- [Blender](https://www.blender.org/download/) 4 or newer for maps. It’s free. Maps also need a Claude plan that includes Opus 5.6.
+- For Roblox games, Roblox Studio open on the same computer, and your own Roblox key so finished maps can go into your game.
 
 ## What you still do yourself
 
@@ -40,7 +49,7 @@ This is an early version, so here is where it stands.
 
 | | |
 | --- | --- |
-| **Tested on Linux** | The app, the film maker, updates, and a full run from idea to films with a stand-in for the AI |
+| **Tested on Linux** | The app, the film maker, updates, and building a map in Blender, and a full run from idea to films with a stand-in for the AI |
 | **Not tested yet** | Real Macs and Windows PCs, real Claude and ChatGPT accounts, YouTube, Roblox Studio and Roblox ads |
 
 ## Updates
@@ -49,4 +58,4 @@ The app looks here for new versions and starts them the next time you open it. I
 
 <p align="center">From the maker of <a href="https://github.com/r64dl/orrery">Orrery</a> and <a href="https://github.com/r64dl/orrery-voice">Orrery Voice</a>.</p>
 
-<p align="center"><sub>Made by 64. © 2026 64. All rights reserved. The source code isn’t public.<br>Not made by, or connected with, Roblox, TikTok, YouTube, Google, Anthropic or OpenAI.</sub></p>
+<p align="center"><sub>Made by 64. © 2026 64. All rights reserved. The source code isn’t public.<br>Not made by, or connected with, Roblox, TikTok, YouTube, Google, Anthropic, OpenAI or Blender.</sub></p>
