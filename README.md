@@ -2,6 +2,11 @@
 
 <p align="center">Orrery Nebula is an app for Mac and Windows that makes games by itself.<br>Type an idea, or leave it empty and let the agents find one.</p>
 
+<p align="center">
+<a href="https://github.com/r64dl/orrery-nebula/releases/latest"><img src="art/mac.svg" width="340" alt="Download for Mac, Apple chips"></a>
+<a href="https://github.com/r64dl/orrery-nebula/releases/latest"><img src="art/windows.svg" width="340" alt="Download for Windows, 64-bit"></a>
+</p>
+
 <p align="center"><img src="art/start.webp" width="92%" alt="The start page, asking: What are we making?"></p>
 
 <h2 align="center">One line in, a whole game out</h2>
@@ -36,6 +41,19 @@
 - A Mac with an Apple chip, or a 64-bit Windows PC.
 - [Blender](https://www.blender.org/download/) 4 or newer for maps. It’s free. Maps also need a Claude plan that includes Opus 5.6.
 - For Roblox games, Roblox Studio open on the same computer, and your own Roblox key so finished maps can go into your game.
+
+## Install
+
+**Mac, with an Apple chip (M1 or newer)**
+1. Download Orrery-Nebula-Mac.zip from the [newest release](https://github.com/r64dl/orrery-nebula/releases/latest), open it, and drag Orrery Nebula into Applications.
+2. Open it. Your Mac says it can’t check the app, so press **Done**.
+3. Open **System Settings**, then **Privacy & Security**, scroll down and press **Open Anyway**.
+
+**Windows, 64-bit**
+1. Download Orrery-Nebula-Windows.zip from the [newest release](https://github.com/r64dl/orrery-nebula/releases/latest), right-click it and choose **Extract All**.
+2. Open **Orrery Nebula.exe**. If a blue box appears, press **More info**, then **Run anyway**.
+
+These warnings appear because the app isn’t signed with a paid Apple or Microsoft certificate yet.
 
 ## What you still do yourself
 
