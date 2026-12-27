@@ -13,7 +13,8 @@
 
 <p align="center">A director plans it. Up to three agents build, draw and film side by side.<br>Another one checks the work and sends back what isn’t good enough.</p>
 
-<p align="center"><img src="art/working.webp" width="92%" alt="Two filmmakers at work on a trailer and a TikTok, in front of the nebula"></p>
+<p align="center"><img src="art/working.webp" width="92%" alt="A game in the middle of being made: three agents at work around the nebula, and what each of them is doing at the side"></p>
+<p align="center"><sub>Shown with a stand-in for the AI.</sub></p>
 
 <h2 align="center">Every map and model is built in Blender</h2>
 
