@@ -30,6 +30,13 @@
 <p align="center"><img src="art/egg-island.webp" width="92%" alt="A small island game with a window that shows five pets and their chances"></p>
 <p align="center"><sub>Both made with the app’s own Blender tools, from scripts written by Claude Opus 5.6 while building the app.</sub></p>
 
+<h2 align="center">Bring a Roblox game you already have</h2>
+
+<p align="center">They study it first, keep its style, and change only what you ask.<br>Every script is copied before and after each job, so you can go back whenever you like.<br>The app reads all of them for holes that cheaters use and code hidden in free models.</p>
+
+<p align="center"><img src="art/safety.webp" width="92%" alt="The Safety page: two things to fix, each with the script and line, and a list of copies to go back to"></p>
+<p align="center"><sub>Shown with a made-up game. Copies hold scripts, not maps and models. A clean check isn’t a promise.</sub></p>
+
 <h2 align="center">See where players drop off</h2>
 
 <p align="center">Funnels for your Roblox games, in percentages: from seeing the icon to pressing Play, staying and coming back.<br>Next to them, what to improve first, with a button that lets the agents do it.</p>
@@ -59,6 +66,7 @@
 - **Funnels** for your Roblox games, and what to improve first.
 - **Full automation.** One switch, and it finds ideas, makes the games and films, and keeps improving them.
 - **Game after game.** Put ideas in the queue and they’re made one after another, in the hours you choose, with a report every day.
+- **Effects, abilities and cutscenes**, for Roblox and browser games. On Roblox the server decides who gets hit, so cheaters can’t.
 - **Sound, music and other languages** for the game itself.
 - **Older versions** of a browser game you can go back to, and a zip ready for itch.io.
 - **Changes you ask for.** Click on a picture or a film, write what should change, and the same agent does it again.
