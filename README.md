@@ -11,7 +11,7 @@
 
 <h2 align="center">One line in, a whole game out</h2>
 
-<p align="center">A director plans it. Up to three agents build, draw and film side by side.<br>Another one checks the work and sends back what isn’t good enough.</p>
+<p align="center">One agent has 24 ideas, another compares them, and the best is tried in plain grey blocks first.<br>Then a director plans it. Up to three agents build, draw and film side by side.<br>Another one checks the work and sends back what isn’t good enough.</p>
 
 <p align="center"><img src="art/working.webp" width="92%" alt="A game in the middle of being made: three agents at work around the nebula, and what each of them is doing at the side"></p>
 <p align="center"><sub>Shown with a stand-in for the AI.</sub></p>
@@ -65,6 +65,7 @@
 
 ## What you need
 
+- A key for Orrery Nebula. It works on one computer.
 - A Claude or ChatGPT account. The agents work on your own plan, and running by themselves uses up its limits.
 - A Mac with an Apple chip, or a 64-bit Windows PC.
 - [Blender](https://www.blender.org/download/) 4 or newer for maps and models. It’s free. They also need a Claude plan that includes Opus 5.6.
@@ -73,13 +74,15 @@
 ## Install
 
 **Mac, with an Apple chip (M1 or newer)**
-1. Download Orrery-Nebula-Mac.zip from the [newest release](https://github.com/r64dl/orrery-nebula/releases/latest), open it, and drag Orrery Nebula into Applications.
+1. Download Orrery-Nebula-Mac.dmg from the [newest release](https://github.com/r64dl/orrery-nebula/releases/latest), open it, and drag Orrery Nebula onto Applications.
 2. Open it. Your Mac says it can’t check the app, so press **Done**.
 3. Open **System Settings**, then **Privacy & Security**, scroll down and press **Open Anyway**.
 
 **Windows, 64-bit**
-1. Download Orrery-Nebula-Windows.zip from the [newest release](https://github.com/r64dl/orrery-nebula/releases/latest), right-click it and choose **Extract All**.
-2. Open **Orrery Nebula.exe**. If a blue box appears, press **More info**, then **Run anyway**.
+1. Download Orrery-Nebula-Setup.exe from the [newest release](https://github.com/r64dl/orrery-nebula/releases/latest) and open it. If a blue box appears, press **More info**, then **Run anyway**.
+2. Press **Install**, then **Open Nebula**.
+
+The first time it opens, it asks for your key. A key works on one computer.
 
 These warnings appear because the app isn’t signed with a paid Apple or Microsoft certificate yet.
 
